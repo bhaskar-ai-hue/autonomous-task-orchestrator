@@ -1,8 +1,8 @@
 [tool.poetry]
-name = "babyagi"
+name = "autonomous-task-orchestrator"
 version = "0.0.8"
-description = ""
-authors = ["Your Name <you@example.com>"]
+description = "Recursive task-planning, prioritization, and self-building agent loop."
+authors = ["Bhaskar <bhaskar.architect@abccompany.com>"]
 
 [tool.poetry.dependencies]
 python = ">=3.10.0,<3.12"

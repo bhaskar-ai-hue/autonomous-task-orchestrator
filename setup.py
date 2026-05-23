@@ -13,14 +13,14 @@ def parse_requirements(filename):
     return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
 
 setup(
-    name="babyagi",  # Ensure this is the desired package name
+    name="autonomous-task-orchestrator",  # Ensure this is the desired package name
     version="0.1.2",  # Update this version appropriately
-    author="Yohei Nakajima",
-    author_email="babyagi@untapped.vc",
-    description="An experimental prototype framework for building self building autonomous agents.",
+    author="Bhaskar",
+    author_email="bhaskar.architect@abccompany.com",
+    description="An experimental prototype framework for building autonomous task-planning agents and self-building loops.",
     long_description=  long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yoheinakajima/babyagi",  # Update if necessary
+    url="https://github.com/bhaskar-ai-hue/autonomous-task-orchestrator",  # Update if necessary
     packages=find_packages(),
     include_package_data=True,  # Include package data as specified in MANIFEST.in
     classifiers=[
